@@ -1,0 +1,11 @@
+﻿  OOP LAB9.cpp
+C:\Users\M.Cosmin\OneDrive\Desktop\Projects\CPP PROJECTS\Facultate\Motroc Cosmin Alexandru OOP LAB1-5\OOP LAB9\OOP LAB9\T9-3.cpp(24,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file 'OOP%20LAB9.cpp')
+  
+C:\Users\M.Cosmin\OneDrive\Desktop\Projects\CPP PROJECTS\Facultate\Motroc Cosmin Alexandru OOP LAB1-5\OOP LAB9\OOP LAB9\T9-4.cpp(107,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file 'OOP%20LAB9.cpp')
+  
+  T9-4.cpp
+C:\Users\M.Cosmin\OneDrive\Desktop\Projects\CPP PROJECTS\Facultate\Motroc Cosmin Alexandru OOP LAB1-5\OOP LAB9\OOP LAB9\T9-4.cpp(107,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Generating Code...
+  OOP LAB9.vcxproj -> C:\Users\M.Cosmin\OneDrive\Desktop\Projects\CPP PROJECTS\Facultate\Motroc Cosmin Alexandru OOP LAB1-5\OOP LAB9\x64\Debug\OOP LAB9.exe
